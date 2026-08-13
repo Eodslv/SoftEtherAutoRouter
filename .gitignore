@@ -1,0 +1,30 @@
+# .NET build output
+**/bin/
+**/obj/
+*.user
+*.suo
+
+# Local development and research material
+work/
+outputs/
+
+# Local application state and logs
+*.log
+active-routes.json
+config.json
+
+# IDE and OS files
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+
+# Signing material must never be committed
+*.pfx
+*.p12
+*.pvk
+*.snk
+*.cer
+*.key
+*.pem
