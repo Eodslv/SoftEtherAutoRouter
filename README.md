@@ -1,5 +1,7 @@
 # SoftEther Auto Router MVP
 
+> **개인용으로 GPT를 사용하여 만들었으며 다른 환경에서 작동하지 않을 수 있습니다.**
+
 Windows 10/11 x64에서 기존 SoftEther VPN Client 위에 동작하는 WinForms MVP입니다.
 
 ## 포함된 기능

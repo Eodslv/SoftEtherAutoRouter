@@ -1,5 +1,7 @@
 # Beta release notes
 
+> **개인용으로 GPT를 사용하여 만들었으며 다른 환경에서 작동하지 않을 수 있습니다.**
+
 ## Requirements
 
 - Windows 10/11 x64
